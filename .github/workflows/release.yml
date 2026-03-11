@@ -43,7 +43,7 @@ jobs:
 
       - name: Docker meta (backend)
         id: meta-backend
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/avault-backend
           tags: |
@@ -54,7 +54,7 @@ jobs:
 
       - name: Docker meta (frontend)
         id: meta-frontend
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/avault-frontend
           tags: |
@@ -65,7 +65,7 @@ jobs:
 
       - name: Docker meta (worker)
         id: meta-worker
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/avault-worker
           tags: |

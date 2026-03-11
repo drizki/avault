@@ -75,7 +75,7 @@ jobs:
             type=raw,value=latest
 
       - name: Build and push backend
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: docker/backend.Dockerfile
@@ -87,7 +87,7 @@ jobs:
           platforms: linux/amd64,linux/arm64
 
       - name: Build and push frontend
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: docker/frontend.Dockerfile
@@ -99,7 +99,7 @@ jobs:
           platforms: linux/amd64,linux/arm64
 
       - name: Build and push worker
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: docker/worker.Dockerfile
